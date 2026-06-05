@@ -9,7 +9,7 @@ import { formatDate, getCategoryColor } from '@/lib/utils';
 import type { Notice } from '@/types';
 import toast from 'react-hot-toast';
 
-const emptyForm = { title: '', description: '', category: 'general' as const, is_active: true, is_pinned: false, published_date: new Date().toISOString().split('T')[0], attachment_url: '' };
+const emptyForm = { title: '', description: '', category: 'general' as Notice['category'], is_active: true, is_pinned: false, published_date: new Date().toISOString().split('T')[0], attachment_url: '' };
 
 export default function AdminNoticesPage() {
   const [notices, setNotices] = useState<Notice[]>([]);

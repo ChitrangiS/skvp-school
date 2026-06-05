@@ -3,11 +3,12 @@
 import React, { useEffect, useState } from 'react';
 import AdminDataTable from '@/components/admin/AdminDataTable';
 import AdminForm from '@/components/admin/AdminForm';
+import FileUpload from '@/components/ui/FileUpload';
 import { getAdminResults, createResult, updateResult, deleteResult, uploadFile } from '@/lib/api';
 import type { Result } from '@/types';
 import toast from 'react-hot-toast';
 
-const emptyForm = { student_name: '', roll_number: '', photo_url: '', class: '', stream: '', year: new Date().getFullYear(), percentage: 0, grade: '', total_marks: 0, subjects: [], is_topper: false, rank: 0 };
+const emptyForm = { student_name: '', roll_number: '', photo_url: '', class: '', stream: '', year: new Date().getFullYear(), percentage: 0, grade: '', total_marks: 0, subjects: [] as { name: string; marks: number }[], is_topper: false, rank: 0 };
 
 export default function AdminResultsPage() {
   const [results, setResults] = useState<Result[]>([]);

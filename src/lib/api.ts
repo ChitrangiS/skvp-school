@@ -3,7 +3,7 @@ import type {
   SiteSettings, Admission, Notice, Result, Topper,
   GalleryAlbum, GalleryPhoto, SchoolEvent, FacultyMember,
   Achievement, Testimonial, Download, ContactMessage,
-  PlusTwoScience, HomepageSection, DashboardStats
+  PlusTwoScience, HomepageSection, DashboardStats, User
 } from '@/types';
 
 // ============================================================

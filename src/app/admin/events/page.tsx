@@ -21,7 +21,23 @@ export default function AdminEventsPage() {
   useEffect(() => { getAdminEvents().then(setEvents); }, []);
 
   const handleAdd = () => { setEditing(null); setForm(emptyForm); setShowForm(true); };
-  const handleEdit = (item: SchoolEvent) => { setEditing(item); setForm({ ...item, photo_urls: item.photo_urls || [] }); setShowForm(true); };
+  const handleEdit = (item: SchoolEvent) => {
+    setEditing(item);
+    setForm({
+      title: item.title,
+      description: item.description,
+      event_date: item.event_date,
+      end_date: item.end_date || '',
+      time: item.time || '',
+      venue: item.venue || '',
+      image_url: item.image_url || '',
+      photo_urls: item.photo_urls || [],
+      category: item.category || '',
+      is_upcoming: item.is_upcoming,
+      is_active: item.is_active,
+    });
+    setShowForm(true);
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

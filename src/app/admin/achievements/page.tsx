@@ -9,7 +9,7 @@ import type { Achievement } from '@/types';
 import FileUpload from '@/components/ui/FileUpload';
 import toast from 'react-hot-toast';
 
-const emptyForm = { title: '', description: '', category: 'academic' as const, date: '', image_url: '', student_name: '', is_active: true, display_order: 0 };
+const emptyForm = { title: '', description: '', category: 'academic' as Achievement['category'], date: '', image_url: '', student_name: '', is_active: true, display_order: 0 };
 
 export default function AdminAchievementsPage() {
   const [items, setItems] = useState<Achievement[]>([]);
