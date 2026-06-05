@@ -8,7 +8,7 @@ import { getAdminTestimonials, createTestimonial, updateTestimonial, deleteTesti
 import type { Testimonial } from '@/types';
 import toast from 'react-hot-toast';
 
-const emptyForm = { name: '', photo_url: '', designation: '', category: 'parent' as const, testimonial: '', rating: 5, is_active: true, display_order: 0 };
+const emptyForm = { name: '', photo_url: '', designation: '', category: 'parent' as Testimonial['category'], testimonial: '', rating: 5, is_active: true, display_order: 0 };
 
 export default function AdminTestimonialsPage() {
   const [items, setItems] = useState<Testimonial[]>([]);

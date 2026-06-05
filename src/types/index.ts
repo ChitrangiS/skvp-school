@@ -123,7 +123,7 @@ export interface GalleryAlbum {
   display_order: number;
   created_at: string;
   updated_at: string;
-  photos?: GalleryPhoto[];
+  photos?: { count: number }[];
   photo_count?: number;
 }
 
